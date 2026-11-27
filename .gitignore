@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+
+# test build output
+test/harness.bundle.mjs
+
+# plugin settings (may hold source tokens)
+data.json
+
+# only public-domain datasets are published; everything else stays private
+data/*
+!data/kjv/

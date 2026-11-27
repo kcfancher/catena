@@ -1,0 +1,29 @@
+{
+  "name": "catena",
+  "version": "0.1.0",
+  "description": "Link and embed Bible verses backed by an offline dataset — no verse files in your vault.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "bible"
+  ],
+  "author": "Keli Fancher",
+  "license": "MIT",
+  "devDependencies": {
+    "@codemirror/language": "^6.12.3",
+    "@codemirror/state": "^6.5.0",
+    "@codemirror/view": "^6.38.6",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.21.0",
+    "obsidian": "latest",
+    "tslib": "^2.4.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "monkey-around": "^3.0.0"
+  }
+}

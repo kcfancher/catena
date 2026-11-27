@@ -1,0 +1,9 @@
+{
+  "id": "catena",
+  "name": "Catena",
+  "version": "0.3.0",
+  "minAppVersion": "1.5.0",
+  "description": "Link and embed Bible verses ({{John 1:1}}, {{!John 1:1-3}}, legacy [[John 1.1]]) backed by an offline dataset — no verse files in your vault.",
+  "author": "Keli Fancher",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,7 @@
+{
+  "translation": "Fixture",
+  "id": "fixture",
+  "books": [
+    { "name": "Genesis", "number": 1, "testament": "OT", "file": "01-genesis.json", "chapters": [2] }
+  ]
+}
